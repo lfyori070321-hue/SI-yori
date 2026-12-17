@@ -1,0 +1,170 @@
+{
+  "meta": {
+    "name": "yori",
+    "title": "yori · 冷感机能少女 / COOL TECHWEAR HEROINE",
+    "version": "1.4.0",
+    "license": "CC BY-NC-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "origin": "Original pure-text anime character design, authored from scratch",
+    "design_method": "pure text-first character setting: identity, hair, face, body, colors, materials, garment construction, counts and pose are all defined in words before any text export is composed"
+  },
+  "identity": {
+    "name": "yori",
+    "gender": "female",
+    "presentation": "tall, slender, androgynous young adult woman",
+    "height_cm": 175,
+    "heads_tall": 7.0,
+    "build": "narrow shoulders, slim waist, long straight legs, lean lightly toned frame, modest bust"
+  },
+  "hair": {
+    "cut": "short, airy, choppy Japanese-anime feather cut; light close-to-the-head crown; front sides around chin length; back tapers neatly to the nape",
+    "color": "bright warm pale champagne-peach blonde with clear peach-gold highlights",
+    "texture": "straight, slightly tousled, piecey razor-cut feathered strands with delicate flyaways; a few crisp light tips flick softly outward around the cheeks and ears",
+    "fringe": "messy off-centre part with a small glimpse of forehead; thin, uneven, see-through wispy bangs fall across the forehead and stop just above the eyebrows; both eyes and both eyebrows stay visible",
+    "non_canonical_variants": [
+      "curly hair",
+      "permed waves",
+      "oversized fluffy pageboy",
+      "mushroom-shaped bob",
+      "long hair",
+      "bangs covering the eyes",
+      "ash-brown or greige hair"
+    ]
+  },
+  "eyes_and_face": {
+    "eyes": "narrow, half-lidded, warm golden amber-brown eyes with delicate lashes, soft translucent highlights and fine warm eyeliner",
+    "skin": "fair luminous porcelain skin with a faint peach blush",
+    "mouth": "small closed mouth with a faintly pouting neutral lip line",
+    "expression": "calm, cool, proud, slightly detached, unsmiling",
+    "three_quarter_portrait": "shoulders at three-quarter angle, head tilted slightly toward her right shoulder, chin lightly lifted, cool self-assured sideways glance, only the faintest knowing upward curve at one corner of the closed lips, a restrained almost imperceptible half-smile"
+  },
+  "outfit_layers": [
+    {
+      "layer_id": "layer_1_inner",
+      "name": "fitted high-neck long-sleeve base top",
+      "color": "matte black",
+      "material": "solid thin matte silk knit",
+      "construction": "plain smooth closed turtleneck, fitted body and fitted long sleeves, no cutouts, no gloss, no harness, no decorative seams; visible at the throat and inside the deep V"
+    },
+    {
+      "layer_id": "layer_2_middle",
+      "name": "tailored button-up satin shirt",
+      "color": "cool silvery-taupe",
+      "material": "satin fabric with soft restrained sheen",
+      "construction": "classic pointed collar worn open into a deep V-neck, small buttons down the center front, gently fitted body tucked neatly into the trousers, slightly puffed long sleeves, no bow, no ruffles; not a loose blouse"
+    },
+    {
+      "layer_id": "layer_3_outer",
+      "name": "open oversized lantern-sleeve jacket",
+      "color": "warm ivory",
+      "material": "matte pure cotton, soft structured, never shiny",
+      "construction": "hip-length; one large folded cape-like shawl collar lying wide across both shoulders and upper back, clean rectangular sailor collar flap at the back, pointed outer collar tips; front hangs open in a deep V with a simple single row of large pale ivory round buttons; hem around the hips; both sleeves long, hugely voluminous puffy lantern sleeves gathered at shoulders and ballooning before narrowing into broad structured pale cuffs with one plain button; subtle tone-on-tone pale grey-white contour-line / topographic swirl pattern covers both puffed sleeves"
+    },
+    {
+      "layer_id": "bottoms",
+      "name": "high-waisted technical jogger cargo trousers",
+      "color": "deep dark graphite-taupe charcoal, clearly much darker than the ivory jacket",
+      "material": "matte technical fabric, never satin, never cream or beige",
+      "construction": "roomy through hips and thighs, tapering smoothly to gathered elastic ankle cuffs with wide matte dark brown-black cuff bands; soft large folds at knees and ankles; one slim vertical silver-grey zipper trim on each outer upper thigh; plain waistband; no suspenders, no hanging ribbons, no extra pockets, no palazzo silhouette"
+    },
+    {
+      "layer_id": "gloves",
+      "name": "plain fitted fingerless gloves",
+      "color": "solid matte black",
+      "material": "soft matte stretch fabric",
+      "construction": "wrist-length, solid black everywhere except exactly one small clean pale diamond-shaped cutout on the back of each glove; no white panels, no cross straps, no knuckle armor, no wrist wraps"
+    },
+    {
+      "layer_id": "boots",
+      "name": "chunky mid-calf combat boots",
+      "color": "matte black leather",
+      "material": "smooth black leather upper, thick black rubber lug sole",
+      "construction": "rounded toes, plain practical upper panels, two wide horizontal buckle straps with small rectangular brushed-silver buckles per boot; no elaborate lacing web, no extra chrome buckles, no pointed toes, no heel spikes"
+    }
+  ],
+  "accessories": [
+    {
+      "accessory_id": "necklace",
+      "name": "fine silver chain necklace",
+      "count": 1,
+      "placement": "around the neck over the black high collar",
+      "description": "one thin fine silver chain with one tiny circular ring pendant"
+    },
+    {
+      "accessory_id": "belt",
+      "name": "narrow black webbed belt",
+      "count": 1,
+      "placement": "at the natural waist",
+      "description": "one plain black webbed belt with one rectangular brushed-silver quick-release buckle"
+    },
+    {
+      "accessory_id": "hip_pouch",
+      "name": "small boxy square flap pouch",
+      "count": 1,
+      "placement": "character's LEFT hip only; viewer's right in a front view; viewer's left in a back view",
+      "description": "matte black rectangular flap pouch with plain flap closure, hung from the belt by one silver clip/carabiner; exactly one pouch in the entire character design"
+    }
+  ],
+  "extra_details": {
+    "shirt_label": "one tiny dark rectangular cloth label on the left chest of the satin shirt",
+    "hardware": "All metal hardware is brushed silver"
+  },
+  "colors": {
+    "hair": "bright warm pale champagne-peach blonde with clear peach-gold highlights",
+    "eyes": "warm golden amber-brown with translucent highlights",
+    "skin": "fair porcelain with faint peach blush",
+    "jacket": "warm ivory",
+    "shirt": "cool silvery-taupe",
+    "inner_top": "matte black",
+    "trousers": "deep dark graphite-taupe charcoal",
+    "gloves": "matte black",
+    "pouch_belt_boots": "matte black",
+    "metal": "brushed silver"
+  },
+  "poses": {
+    "signature_walk": {
+      "pose_id": "signature_walk",
+      "name": "relaxed mid-step walk, left hand at hip",
+      "description": "frozen relaxed mid-step walking pose: left leg steps forward with the boot planted flat; right leg trails behind with the heel lightly raised; left arm bent with the black fingerless-gloved left hand resting lightly at her left hip beside the small square pouch, bare fingers relaxed and gracefully draped downward; right arm hangs straight down at her side with bare fingertips loosely relaxed",
+      "front_view": "faces the viewer directly, cool half-lidded amber eyes looking straight ahead, small closed mouth, calm aloof expression",
+      "side_view": "clean right-facing side profile; near left hand rests on her hip, right arm hidden behind her body, eye gently closed, face serene and cool",
+      "back_view": "back of her head, plain ivory jacket back and folded cape collar, left elbow bent toward the pouch on her left hip, right hand hanging down, face hidden",
+      "tags": [
+        "canonical",
+        "signature"
+      ]
+    }
+  },
+  "expressions": [
+    {
+      "preset_id": "cold_neutral",
+      "label": "冷淡平静 / default",
+      "description": "upright head, direct steady cold gaze through half-lidded golden eyes, calm neutral closed mouth, coolly composed"
+    },
+    {
+      "preset_id": "faint_smirk",
+      "label": "似笑非笑 / restrained knowing smirk",
+      "description": "head tilted slightly toward her right shoulder, half-lidded eyes glancing sideways, one corner of her closed lips subtly lifted in a faint knowing amused smirk"
+    },
+    {
+      "preset_id": "tired_soft",
+      "label": "倦怠垂眸 / eyes closed",
+      "description": "head tilted slightly down and to the side, eyes gently closed, long lashes resting, brows relaxed, lips softly closed, quiet tired tender detached expression"
+    }
+  ],
+  "invariants": {
+    "character_name": "yori",
+    "upper_body_layer_count": 3,
+    "total_bags_in_character_design": 1,
+    "bag_side": "character's left hip",
+    "belt_count": 1,
+    "necklace_count": 1,
+    "left_sleeve_pattern": "tone-on-tone contour-line swirl",
+    "right_sleeve_pattern": "tone-on-tone contour-line swirl",
+    "both_sleeves_patterned": true,
+    "pouch_absent_on_right_hip": true,
+    "outer_color": "warm ivory",
+    "trousers_are_dark": true,
+    "hardware_surface": "brushed silver"
+  }
+}
